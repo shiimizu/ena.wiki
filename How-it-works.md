@@ -1,5 +1,5 @@
 # The case for concurrency
-Imagine you're at the workplace. There are workers available.
+Imagine an office, at the workplace. There are workers available.
 
 Say there's only one worker and one board. The worker is assigned to the board and goes through a list of threads, processing them sequentially because they only have so many hands to work with.
 
