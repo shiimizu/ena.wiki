@@ -27,8 +27,8 @@ Threads are fetched from `threads.json` and `archive.json` with the `If-Modified
 Some processing happens and only the new, modified, and deleted threads are kept and pushed to the queue.
 
 Each thread is popped off the queue and gets sent to be worked on.
-* **New/Modified** => Download thread and each post is upserted to DB => For each post with media, download it and upsert the hashsum (sha256) to DB
-* **Deleted** => Download to check if 404, if it is, mark it as deleted in DB
+* **New/Modified** → Download thread and each post is upserted to DB → For each post with media, download it and upsert the hashsum (sha256) to DB
+* **Deleted** → Download to check if 404, if it is, mark it as deleted in DB
 
 Some behind the scenes work is done to orchestrate multiple proxies with multiple boards
 
