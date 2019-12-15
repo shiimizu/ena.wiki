@@ -36,7 +36,7 @@ Some behind the scenes work is done to orchestrate multiple proxies with multipl
 
 ---
 
-It seems pretty straightforward. How is it working out?
+>No really, how does it work?
 
 The secret is the UPSERT functionality that a relational database gives us. It inserts the post if there's none, or updates that post with the new post fields. Not a single `JOIN` is necessary. The cost of `INSERT` and `SET` is next to none. This is why it would be challenging and inefficient to do using No-SQL databases as you would have to **unpack** and **traverse** the `posts` array every time.
 
