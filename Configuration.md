@@ -1,4 +1,5 @@
 # Configuration
+> <sup><b>For v0.5.0+</b></sup>
 
 The `ena_config.json` file specifies properties in which to connect to a database and poll boards with various settings. Environment variables are also provided and override the json fields where applicable.
 
