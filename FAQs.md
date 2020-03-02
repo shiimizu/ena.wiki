@@ -6,3 +6,6 @@ Set your `ENA_LOG` environment variable to `info`.
 $ export ENA_LOG=info	# unix
 $ $env:ENA_LOG='info'	# powershell
 ```
+
+### How are you so lightweight?
+By using green threads and Rust.
