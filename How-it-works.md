@@ -1,3 +1,41 @@
+# Overview
+Each board is run concurrently and runs 2 threads side by side as well. One for live threads and the other for archived threads.  
+Each thread is fetched from their respective json listings and then further processed into the database.
+Afterwards the media files are fetched.
+
+I have tried 3 threads with the latter dedicated to media downloading but it didn't work out as the scheduler hardly ever got to it resulting in an unbearable lag in having to wait for the media just to be fetched! Trying to exit out of the program felt like being held hostage.
+
+# Backend view
+The secret is the `UPSERT` functionality that a relational database provides. Each row consists of a post with all its respective fields. The `UPSERT` inserts the post if there's none, or updates that post with the new post fields. Not a single `JOIN` is necessary. The cost of `INSERT` and `SET` is next to none. This is why it would be challenging and inefficient with No-SQL databases as you would have to **unpack** and **traverse** the `posts` array from the json every time.
+
+---
+
+**Things to account for:**
+* OP field changes
+* Post deletions
+* Every post field changes. Contrary to popular belief, all posts are mutable due to the fact that Mods exist, and can ban any poster at any time (ie. change the comment text).
+
+The first two can be handled somewhat easily. The third is not possible without questionable overhead.
+
+In theory, using the power of an `UPSERT` allows to retain all posts with 100% accuracy.
+
+---
+
+<details><summary>Previous implementations</summary>
+<p>
+
+
+```
+Windows:
+nightly-x86_64-pc-windows-msvc
+rustc 1.43.0-nightly (58b834344 2020-02-05)
+
+Linux:
+nightly-x86_64-unknown-linux-gnu
+rustc 1.43.0-nightly (58b834344 2020-02-05)
+```
+
+
 # The case for concurrency
 Imagine an office, at the workplace. There are workers available.
 
@@ -48,3 +86,7 @@ The secret is the UPSERT functionality that a relational database gives us. It i
 The first two can be handled somewhat easily. The third is not possible without questionable overhead.
 
 In theory, the method laid out above has the ability to retain all posts with **100% accuracy**.
+
+
+</p>
+</details>
