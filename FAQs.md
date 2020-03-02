@@ -7,5 +7,5 @@ $ export ENA_LOG=info	# unix
 $ $env:ENA_LOG='info'	# powershell
 ```
 
-### How are you so lightweight?
+### How is it so lightweight?
 By using green threads and Rust.
