@@ -21,8 +21,8 @@ The `ena_config.json` file specifies properties in which to connect to a databas
 | `mediaUrl`           | `string`  | Media API endpoint (HTTP only)                                     | `ENA_MEDIA_URL`         | `http://i.4cdn.org`                                                  |
 |                      |           |                                                                    |                         |                                                                      |
 | `board`              | `string`  | Board name                                                         |                         | ` `                                                              |
-| `retryAttempts`      | `string`  | Retry the HTTP request for the specified amount if an error occurs |                         | `3`                                                                  |
-| `refreshDelay`       | `string`  | Time between fetching board updates in seconds (board ratelimit)   |                         | `20`                                                                 |
+| `retryAttempts`      | `integer`  | Retry the HTTP request for the specified amount if an error occurs |                         | `3`                                                                  |
+| `refreshDelay`       | `integer`  | Time between fetching board updates in seconds (board ratelimit)   |                         | `20`                                                                 |
 | `throttleMillisec`   | `integer` | Time between fetching each thread in milliseconds (ratelimit)      |                         | `1000`                                                               |
 | `downloadMedia`      | `bool`    | Whether to download and hash (sha256) the media                    |                         | `false`                                                              |
 | `downloadThumbnails` | `bool`    | Whether to download and hash (sha256) the media thumbnails         |                         | `false`                                                              |
