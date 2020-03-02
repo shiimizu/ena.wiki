@@ -17,23 +17,12 @@ The secret is the `UPSERT` functionality that a relational database provides. Ea
 
 The first two can be handled somewhat easily. The third is not possible without questionable overhead.
 
-In theory, using the power of an `UPSERT` allows to retain all posts with 100% accuracy.
+In theory, by using the power of `UPSERT`s, every post can expect to retain 100% accuracy.
 
 ---
 
 <details><summary>Previous implementations</summary>
 <p>
-
-
-```
-Windows:
-nightly-x86_64-pc-windows-msvc
-rustc 1.43.0-nightly (58b834344 2020-02-05)
-
-Linux:
-nightly-x86_64-unknown-linux-gnu
-rustc 1.43.0-nightly (58b834344 2020-02-05)
-```
 
 
 # The case for concurrency
