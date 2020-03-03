@@ -1,9 +1,13 @@
 # Overview
 Each board is run concurrently and runs 2 threads side by side as well. One for live threads and the other for archived threads.  
-Each thread is fetched from their respective json listings and then further processed into the database.
-Afterwards the media files are fetched.
+Each thread is fetched from their respective json listings and then further processed into the database.  
+Afterwards the media files are fetched.  
 
-I have tried 3 threads with the latter dedicated to media downloading but it didn't work out as the scheduler hardly ever got to it resulting in an unbearable lag in having to wait for the media just to be fetched! Trying to exit out of the program felt like being held hostage.
+I have tried 3 threads with the latter dedicated to media downloading but it didn't work out as the scheduler hardly ever got to it resulting in an unbearable lag in having to wait for the media just to be fetched! Trying to exit out of the program felt like being held hostage.  
+
+The respective cache/metadata is updated only when all their respective threads have finished downloading. This means if you stop the program halfway or anytime before a threads list is finished, and restart the program, the list of threads will use the one from the cache in addition to new threads fetched. This is done by default to prevent data loss caused by hiatuses when the program isn't archiving. If you have already downloaded all ~150 of live threads and you know you won't miss much, such as a simple restart, then it is recommended to toggle this behavior through the [environment variables](https://github.com/shiimizu/ena/wiki/Configuration#extra-environment-variables) before starting the program again.   
+tl;dr:  
+\> Me stop program before done. Start again. Fetch same threads from last time + new live ones. Yay! This program good.
 
 # Backend view
 The secret is the `UPSERT` functionality that a relational database provides. Each row consists of a post with all its respective fields. The `UPSERT` inserts the post if there's none, or updates that post with the new post fields. Not a single `JOIN` is necessary. The cost of `INSERT` and `SET` is next to none. This is why it would be challenging and inefficient with No-SQL databases as you would have to **unpack** and **traverse** the `posts` array from the json every time.
