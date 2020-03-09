@@ -1,11 +1,18 @@
 Welcome to the FAQs.
 
 ### Why is there no output?
-Set your `ENA_LOG` environment variable to `info`.
+Set your `ENA_LOG` environment variable to `ena=info`.
 ```shell
 $ export ENA_LOG=ena=info	# unix
 $ $env:ENA_LOG='ena=info'	# powershell
 ```
+
+### How can I use Asagi's schema?
+It's done through [`VIEWS`](https://www.postgresqltutorial.com/managing-postgresql-views/). So you can query it like 
+```sql
+select * from public.x_asagi;
+```
+Where `public` is the schema and `x` is the board.
 
 ### How is it so lightweight?
 By using green threads and Rust.
