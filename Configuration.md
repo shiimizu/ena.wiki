@@ -77,7 +77,7 @@ The `ena_config.json` file specifies properties in which to connect to a databas
 ## Extra Environment Variables
 | Environment Variable | Example           | Default | Description                                                                                                                                                                                                           |
 | -------------------- | ----------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ENA_LOG`            | `info`            | `none`  | Sets the level of process output. It is recommended to set this value to `info` if you want to see text output. More info can be viewed in the [log](https://github.com/seanmonstar/pretty-env-logger) documentation. |
+| `ENA_LOG`            | `info`            | `none`  | Sets the level of process output. It is recommended to set this value to `info` if you want to see text output. More info can be viewed in the [log](https://docs.rs/env_logger/*/env_logger/) documentation. |
 | `ENA_RESUME`         | `true` or `false` | `none`  | Whether to skip (re)downloading the list of cached live threads (~150 of them) + new threads on each restart of the program. This (`none`/`false`) is the default behavior as it prevents loss of data from hiatuses.                                                                                                                    |
 
 
