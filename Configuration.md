@@ -2,19 +2,19 @@
 
 The `ena_config.json` file specifies properties in which to connect to a database and poll boards with various settings. Environment variables are also provided and override the json fields where applicable.
 
-## ena_config.json Attributes
+## The JSON Attributes
 
 
 | Attribute            | Type      | Description                                                        | Environment Variable    | Default                                                              |
 | -------------------- | --------- | ------------------------------------------------------------------ | ----------------------- | -------------------------------------------------------------------- |
-| `engine`             | `string`  | The database engine to use (Attribute not used)                    | `ENA_DATABASE`          | `postgresql`                                                         |
+| `engine`             | `string`  | The database engine to use                    | `ENA_DATABASE`          | `postgresql`                                                         |
 | `database`           | `string`  | The name of the database                                           | `ENA_DATABASE_NAME`     | `archive_ena`                                                        |
 | `schema`             | `string`  | The schema to use                                                  | `ENA_DATABASE_SCHEMA`   | `public`                                                             |
 | `host`               | `string`  | The ip address for the database server                             | `ENA_DATABASE_HOST`     | `localhost`                                                          |
 | `port`               | `integer` | The port number for the database server                            | `ENA_DATABASE_PORT`     | `5432`                                                               |
 | `username`           | `string`  | The username for the database                                      | `ENA_DATABASE_USERNAME` | `postgres`                                                           |
 | `password`           | `string`  | The password for the database                                      | `ENA_DATABASE_PASSWORD` | `pass`                                                               |
-| `charset`            | `string`  | The charset of the database (Attribute not used)                   | `ENA_DATABASE_CHARSET`  | `utf8`                                                               |
+| `charset`            | `string`  | The charset of the database                   | `ENA_DATABASE_CHARSET`  | `utf8`                                                               |
 | `path`               | `string`  | The folder path to store downloaded media                          | `ENA_PATH`              | `./archive`                                                          |
 | `userAgent`          | `string`  | The user agent to use for HTTP requests                            | `ENA_USERAGENT`         | `ena/0.0.0` |
 | `apiUrl`             | `string`  | API endpoint (HTTP only)                                           | `ENA_API_URL`           | `http://a.4cdn.org`                                                  |
@@ -22,8 +22,8 @@ The `ena_config.json` file specifies properties in which to connect to a databas
 |                      |           |                                                                    |                         |                                                                      |
 | `board`              | `string`  | Board name                                                         |                         | ` `                                                              |
 | `retryAttempts`      | `integer`  | Retry the HTTP request for the specified amount if an error occurs |                         | `3`                                                                  |
-| `refreshDelay`       | `integer`  | Time between fetching board updates in seconds (board ratelimit)   |                         | `20`                                                                 |
-| `throttleMillisec`   | `integer` | Time between fetching each thread in milliseconds (ratelimit)      |                         | `1000`                                                               |
+| `refreshDelay`       | `integer`  | Time in seconds between fetching board updates (board ratelimit)   |                         | `20`                                                                 |
+| `throttleMillisec`   | `integer` | Time in milliseconds between fetching each thread (ratelimit)      |                         | `1000`                                                               |
 | `downloadMedia`      | `bool`    | Whether to download and hash (sha256) the media                    |                         | `false`                                                              |
 | `downloadThumbnails` | `bool`    | Whether to download and hash (sha256) the media thumbnails         |                         | `false`                                                              |
 | `keepMedia`          | `bool`    | Whether to keep the downloaded media on disk                       |                         | `false`                                                              |
@@ -77,7 +77,7 @@ The `ena_config.json` file specifies properties in which to connect to a databas
 ## Extra Environment Variables
 | Environment Variable | Example           | Default | Description                                                                                                                                                                                                           |
 | -------------------- | ----------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ENA_LOG`            | `info`            | `none`  | Sets the level of process output. It is recommended to set this value to `info` if you want to see text output. More info can be viewed in the [log](https://docs.rs/env_logger/*/env_logger/) documentation. |
-| `ENA_RESUME`         | `true` or `false` | `none`  | Whether to skip (re)downloading the list of cached live threads (~150 of them) + new threads on each restart of the program. This (`none`/`false`) is the default behavior as it prevents loss of data from hiatuses.                                                                                                                    |
+| `ENA_LOG`            | `info`            | ` `  | Sets the level of process output. It is recommended to set this value to `info` if you want to see text output. More info can be viewed in the [log](https://docs.rs/env_logger/*/env_logger/) documentation. |
+| `ENA_RESUME`         | `true` or `false` | ` `  | Whether to skip (re)downloading the list of cached live threads (~150 of them) + new threads on each restart of the program. The default behavior is `false` or not set as it prevents loss of data from hiatuses.                                                                                                                    |
 
 
