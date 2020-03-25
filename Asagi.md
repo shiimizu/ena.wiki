@@ -4,8 +4,14 @@
 ## Using Ena as an Asagi drop-in replacement
 I've added support to use Asagi's schema for Ena. Improvements have been made such as the overall lower memory usage and bandwidth. Unlike Asagi, things aren't kept in memory and the database does all the hard work, so it may feel a bit slower because we're relying on a questionable database to do consistent `UPSERT`s.
 
+> Did you change anything?  
+
+Yeah. I added an `archivedOn` field in the `exif` column because I believe it was originally supposed to be there.  
+The `exif` now looks something like `{"uniqueIps": "32", "archivedOn": 1234567}`.
+
 ### Runtime dependencies
 * [MySQL](https://dev.mysql.com/downloads/mysql) or [Percona](https://www.percona.com/downloads/Percona-Server-LATEST) >= 8
+
 
 ### Example [config](https://github.com/shiimizu/ena/wiki/Configuration) file
 The `engine` can be `mysql`|`innodb`|`tokudb`, with `mysql` synonymous to `innodb`.  
@@ -52,7 +58,6 @@ Notice the `asagiMode` and `strictMode` fields. Both of these need to be set `tr
 ```
 > `boardSettings` is the default settings for all boards listed in the `boards` array. To override any attribute, just specify them in the specific board.
 
-<br>
 <br>
 
 **Note:**  
