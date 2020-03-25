@@ -6,7 +6,7 @@ The `ena_config.json` file specifies properties in which to connect to a databas
 
 | Attribute            | Type      | Description                                                                     | Environment Variable    | Default             |
 | -------------------- | --------- | ------------------------------------------------------------------------------- | ----------------------- | ------------------- |
-| `engine`             | `string`  | The database engine to use                                                      | `ENA_DATABASE`          | `postgresql`        |
+| `engine`             | `string`  | The database engine to use. Can be one of the following: `postgresql` \| `timescaledb` \| `mysql` \| `innodb` \| `tokudb`                                                      | `ENA_DATABASE`          | `postgresql`        |
 | `database`           | `string`  | The name of the database                                                        | `ENA_DATABASE_NAME`     | `archive_ena`       |
 | `schema`             | `string`  | The schema to use                                                               | `ENA_DATABASE_SCHEMA`   | `public`            |
 | `host`               | `string`  | The ip address for the database server                                          | `ENA_DATABASE_HOST`     | `localhost`         |
@@ -19,7 +19,7 @@ The `ena_config.json` file specifies properties in which to connect to a databas
 | `apiUrl`             | `string`  | API endpoint (HTTP only)                                                        | `ENA_API_URL`           | `http://a.4cdn.org` |
 | `mediaUrl`           | `string`  | Media API endpoint (HTTP only)                                                  | `ENA_MEDIA_URL`         | `http://i.4cdn.org` |
 | `dbUrl`              | `string`  | The database URL to connect with. This takes priority against the fields above. | `ENA_DB_URL`            | ` `                 |
-| `asagiMode`          | `bool`    | Use the Asagi schema alongside MySQL. `strictMode` must be set to `true`.       | `ENA_ASAGI_MODE`        | `false`             |
+| `asagiMode`          | `bool`    | Use the Asagi schema alongside MySQL. `strictMode` must be set to `true`       | `ENA_ASAGI_MODE`        | `false`             |
 | `strictMode`         | `bool`    | Toggle fetching threads sequentially (`true`) or concurrently (`false`)         | `ENA_STRICT_MODE`       | `false`             |
 |                      |           |                                                                                 |                         |                     |
 | `board`              | `string`  | Board name                                                                      |                         | ` `                 |
