@@ -2,7 +2,7 @@
 > [Asagi](http://eksopl.github.io/asagi) was a reimplementation of Fuuka's dumper side in Java. It allowed you to dump and archive posts, images and all relevant data from imageboards into a local database and local image store. The original project only supported 4chan.
 
 ## Using Ena as an Asagi drop-in replacement
-I've added support to use Asagi's schema for Ena. Improvements have been made such as the overall lower memory usage and bandwidth. Unlike Asagi, things aren't kept in memory and the database does all the hard work, so it may feel a bit slower because we're relying on a questionable database to do consistent `UPSERT`s.
+I've added support to use Asagi's schema for Ena. All you need to change is the config file. Improvements have been made such as the overall lower memory usage and bandwidth. Unlike Asagi, things aren't kept in memory and the database does all the hard work, so it may feel a bit slower because we're relying on a questionable DBMS to do consistent `UPSERT`s.
 
 > Did you change anything?  
 
