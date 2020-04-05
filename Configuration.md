@@ -16,8 +16,8 @@ The `ena_config.json` file specifies properties in which to connect to a databas
 | `charset`            | `string`  | The charset of the database                                                     | `ENA_DATABASE_CHARSET`  | `utf8`              |
 | `path`               | `string`  | The folder path to store downloaded media                                       | `ENA_PATH`              | `./archive`         |
 | `userAgent`          | `string`  | The user agent to use for HTTP requests                                         | `ENA_USERAGENT`         | `ena/0.0.0`         |
-| `apiUrl`             | `string`  | API endpoint (HTTP only)                                                        | `ENA_API_URL`           | `http://a.4cdn.org` |
-| `mediaUrl`           | `string`  | Media API endpoint (HTTP only)                                                  | `ENA_MEDIA_URL`         | `http://i.4cdn.org` |
+| `apiUrl`             | `string`  | API endpoint                                                        | `ENA_API_URL`           | `https://a.4cdn.org` |
+| `mediaUrl`           | `string`  | Media API endpoint                                                  | `ENA_MEDIA_URL`         | `https://i.4cdn.org` |
 | `dbUrl`              | `string`  | The database URL to connect with. This takes priority against the fields above. | `ENA_DB_URL`            | ` `                 |
 | `asagiMode`          | `bool`    | Use the Asagi schema alongside MySQL. `strictMode` must be set to `true`       | `ENA_ASAGI_MODE`        | `false`             |
 | `strictMode`         | `bool`    | Toggle fetching threads sequentially (`true`) or concurrently (`false`)         | `ENA_STRICT_MODE`       | `false`             |
