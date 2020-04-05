@@ -29,8 +29,8 @@ Notice the `asagiMode` and `strictMode` fields. Both of these need to be set `tr
     "charset": "utf8mb4",
     "path": "./archive",
     "userAgent": "Mozilla/5.0 (Windows NT 10.0; rv:68.0) Gecko/20100101 Firefox/68.0",
-    "apiUrl": "http://a.4cdn.org",
-    "mediaUrl": "http://i.4cdn.org",
+    "apiUrl": "https://a.4cdn.org",
+    "mediaUrl": "https://i.4cdn.org",
     "asagiMode": true,
     "strictMode": true
   },
