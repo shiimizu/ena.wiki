@@ -1,1 +1,0 @@
-Go [here](https://shiimizu.github.io/ena.docs)
