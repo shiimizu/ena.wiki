@@ -1,0 +1,5 @@
+* [Energy efficiency across programming languages](https://sites.google.com/view/energy-efficiency-languages/results)
+* [Which programs are fastest?](https://benchmarksgame-team.pages.debian.net/benchmarksgame/which-programs-are-fastest.html)
+* [Why should I rust?](https://www.reddit.com/r/rust/comments/ekuiql/why_should_i_rust/)
+* [Why Rust](https://www.youtube.com/watch?v=2KTG3OQPPJ4)
+* [Another reason to have a look at Rust](https://blog.katlex.com/blog/another-reason-to-have-a-look-at-rust)
