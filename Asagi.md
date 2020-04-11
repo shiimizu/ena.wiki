@@ -6,11 +6,11 @@ I've added support to use Asagi's schema for Ena. All you need to change is the 
 
 > Did you change anything?  
 
-Yeah. I added an `archivedOn` field in the `exif` column because I believe it was originally supposed to be there.  
-The `exif` now looks something like `{"uniqueIps": "32", "archivedOn": 1234567}`.
+I added an `archivedOn` field in the `exif` column because I believe it was originally supposed to be there.  
+The `exif` column is a `TEXT` field and now looks something like `{"uniqueIps": "32", "archivedOn": 1234567}`.
 
 ### Runtime dependencies
-* [MySQL](https://dev.mysql.com/downloads/mysql) or [Percona](https://www.percona.com/downloads/Percona-Server-LATEST) >= 8
+* MySQL >= 8
 
 
 ### Example [config](https://github.com/shiimizu/ena/wiki/Configuration) file
@@ -61,4 +61,4 @@ Notice the `asagiMode` and `strictMode` fields. Both of these need to be set `tr
 <br>
 
 **Note:**  
-You could still use the main schema with Postgres as it has an Asagi schema through `VIEW`s. That way you get the best of both worlds!  
+You could still use the main schema with Postgres as it has an Asagi schema through [`VIEW`](https://github.com/shiimizu/ena/wiki/FAQs)s. That way you get the best of both worlds!  
