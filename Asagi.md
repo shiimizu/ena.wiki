@@ -6,7 +6,7 @@ I've added support to use Asagi's schema for Ena. All you need to change is the 
 
 > Did you change anything?  
 
-I added an `archivedOn` field in the `exif` column because I believe it was originally supposed to be there.  
+I added an `archivedOn` value in the `exif` column because I believe it was originally supposed to be there.  
 The `exif` column is a `TEXT` field and now looks something like `{"uniqueIps": "32", "archivedOn": 1234567}`.
 
 ### Runtime dependencies
