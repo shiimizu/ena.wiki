@@ -3,3 +3,5 @@
 * [Why should I rust?](https://www.reddit.com/r/rust/comments/ekuiql/why_should_i_rust/)
 * [Why Rust](https://www.youtube.com/watch?v=2KTG3OQPPJ4)
 * [Another reason to have a look at Rust](https://blog.katlex.com/blog/another-reason-to-have-a-look-at-rust)
+* [Kubernetes: A Rusty Friendship](https://deislabs.io/posts/kubernetes-a-rusty-friendship)
+* Statically typed and upfront complexity pays off as seen by these [comments](https://www.reddit.com/r/programming/comments/fxaji0/porting_to_typescript_solved_our_api_woes)
