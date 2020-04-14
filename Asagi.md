@@ -10,8 +10,8 @@ I added an `archivedOn` value in the `exif` column because I believe it was orig
 The `exif` column is a `TEXT` field and now looks something like `{"uniqueIps": "32", "archivedOn": 1234567}`.
 
 ### Runtime dependencies
-* MySQL >= 8
-
+* MySQL<sup>*</sup> <span> </span> >= 8  
+<sub>*As long as it has the JSON_TABLE function</sub>
 
 ### Example [config](https://github.com/shiimizu/ena/wiki/Configuration) file
 The `engine` can be `mysql`|`innodb`|`tokudb`, with `mysql` synonymous to `innodb`.  
