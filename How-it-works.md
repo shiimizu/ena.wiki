@@ -8,7 +8,7 @@ The respective thread entry in the cache/metadata is updated only when all threa
 This is done by default to prevent data loss caused by hiatuses when the program isn't archiving. If you have already downloaded all ~150 of live threads _and_ you _know_ you won't miss much, such as a simple restart, then it is recommended to toggle this behavior through the [environment variables](https://github.com/shiimizu/ena/wiki/Configuration#extra-environment-variables) before starting the program again.   
 
 _tl;dr:_  
-\> Me stop program before done. Start again. Fetch same threads from last time + new live ones. Yay! This is good program..
+\> Me stop program before done. Start again. Fetch same threads from last time + new live ones.
 
 # A closer look
 The secret is the `UPSERT` functionality that a _relational_ database provides. Each row consists of a post with all its respective fields. The `UPSERT` inserts the post if there's none, or updates that post with the new post fields.  
