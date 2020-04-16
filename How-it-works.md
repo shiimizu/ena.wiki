@@ -27,5 +27,7 @@ The cost of `INSERT` and `SET`/`UPDATE` is next to none. This is why it would be
 
 The first two can be handled somewhat easily. The third is not possible without questionable overhead.
 
-In theory, by using the power of `UPSERT`s, every post can expect to retain 100% accuracy.
+In theory, by using the power of `UPSERT`s, every thread and post can expect to retain 100% accuracy.
 
+## Data loss
+As mentioned above, in the event of a crash, or simply not running, Ena will use the cached list threads from before the event and diff, patch, and merge with the new threads so you always get up-to-date posts and media. As long as the hiatus permits not missing OS losing any posts in the meantime, you need not worry. A network failure will cause to retry as many amounts specified until moving on.
