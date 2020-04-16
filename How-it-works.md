@@ -3,6 +3,7 @@ Each board is run concurrently side by side by default.
 3 threads in total, one for live threads, the other for archived threads, and the last background thread for media files.  
 Each thread is fetched from their respective endpoints and then further processed into the database.  
 Media files are fetched in the background so live/archived threads have priority.  
+
 The respective thread entry in the cache/metadata is updated only when all threads from their respective endpoints have finished downloading. This means if you stop the program halfway or anytime before a threads list is finished, and restart the program, the list of threads will use the one from the cache with addition to the new threads fetched.  
 This is done by default to prevent data loss caused by hiatuses when the program isn't archiving. If you have already downloaded all ~150 of live threads _and_ you _know_ you won't miss much, such as a simple restart, then it is recommended to toggle this behavior through the [environment variables](https://github.com/shiimizu/ena/wiki/Configuration#extra-environment-variables) before starting the program again.   
 
