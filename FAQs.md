@@ -10,9 +10,9 @@ $ $env:ENA_LOG='ena=info'	# powershell
 ### How can I use Asagi's schema?
 It's done through [`VIEWS`](https://www.postgresqltutorial.com/managing-postgresql-views/) with `_asagi` appended to every board. So you can query it like 
 ```sql
-select * from public.x_asagi;
+select * from public.diy_asagi;
 ```
-Where `public` is the schema and `x` is the board.
+Where `public` is the schema and `diy` is the board.
 
 ### How is it so lightweight?
 By using green threads and Rust.
