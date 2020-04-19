@@ -1,3 +1,6 @@
+> [🎶](https://www.youtube.com/watch?v=eVbTkFsCc24) [*Most loved, most hated at the same time*](https://stackoverflow.blog/2020/01/20/what-is-rust-and-why-is-it-so-popular/)  
+<br>
+
 * [Energy efficiency across programming languages](https://sites.google.com/view/energy-efficiency-languages/results)
 * [Which programs are fastest?](https://benchmarksgame-team.pages.debian.net/benchmarksgame/which-programs-are-fastest.html)
 * [Why should I rust?](https://www.reddit.com/r/rust/comments/ekuiql/why_should_i_rust/)<sup> [[α](https://archive.is/5QQUY)]</sup>
