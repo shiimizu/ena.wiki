@@ -5,5 +5,6 @@
 * [Another reason to have a look at Rust](https://blog.katlex.com/blog/another-reason-to-have-a-look-at-rust)
 * [List of companies using Rust in production](https://www.rust-lang.org/production/users)
 * [Kubernetes: A Rusty Friendship](https://deislabs.io/posts/kubernetes-a-rusty-friendship)
-* As seen by these [comments](https://www.reddit.com/r/programming/comments/fxaji0/porting_to_typescript_solved_our_api_woes), being statically typed and sacrificing convenience<br>for upfront complexity pays off in the long run
+* As seen by these [comments](https://www.reddit.com/r/programming/comments/fxaji0/porting_to_typescript_solved_our_api_woes), being statically typed and sacrificing convenience<br> for upfront complexity pays off in the long run
 * [High-speed network driver benchmarks](https://github.com/ixy-languages/ixy-languages)
+* [Considering Rust](https://www.youtube.com/watch?v=DnT-LUQgc7s)<sup> [[λ](https://news.ycombinator.com/item?id=22512214)][[α](https://archive.is/AqSko)]</sup>
