@@ -35,24 +35,26 @@ Originally you could just do this
 ```console
 $ cargo build --target x86_64-unknown-linux-musl
 ```
-But recently I had to use a [muslrust](https://github.com/clux/muslrust) which is docker image that has all the dependencies pre-installed such as `openssl` and `pq`.  
-Taking this from the docs just do
+But recently I had to use [muslrust](https://github.com/clux/muslrust) which is docker image that has all the dependencies pre-installed such as `openssl` and `pq`.  
+Taken from the docs:  
+
+Bash/ZSH:
 ```bash
 musl-build() {
   docker run \
     -v cargo-cache:/root/.cargo/registry \
     -v "$PWD:/volume" \
-    --rm -it clux/muslrust cargo build --release
+    --rm -it clux/muslrust cargo build --release --target x86_64-unknown-linux-musl
 }
 ```
 
-On Powershell:
+Powershell:
 ```powershell 
 function musl-build { `
   docker run -v "cargo-cache:/root/.cargo/registry" -v `
     "$PWD\:/volume" `
     --rm -it clux/muslrust `
-    cargo build --target x86_64-unknown-linux-musl `
+    cargo build —-release --target x86_64-unknown-linux-musl `
 }
 ```
 Then in your project
