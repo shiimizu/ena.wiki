@@ -33,7 +33,7 @@ $ cargo build --release --target x86_64-unknown-linux-gnu
 #### musl
 Originally you could just do this
 ```console
-$ cargo build --target x86_64-unknown-linux-musl
+$ cargo build —-release --target x86_64-unknown-linux-musl
 ```
 But recently I had to use [muslrust](https://github.com/clux/muslrust) which is docker image that has all the dependencies pre-installed such as `openssl` and `pq`.  
 Taken from the docs:  
