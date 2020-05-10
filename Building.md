@@ -1,44 +1,57 @@
 # Building Ena
+
+* [`openssl`](https://github.com/openssl/openssl) is a requisite as the [`mysql_async`](https://github.com/blackbeam/mysql_async) crate depends on it.
+
 Download and install [Rust](https://www.rust-lang.org/tools/install) if you haven't already.  
 Before building, clone the repo
 ```console
-$ git clone https://github.com/shiimizu/ena.git
-$ cd ena
+git clone https://github.com/shiimizu/ena.git
+cd ena
 ```
 
-After building, executables are found in the `target` directory.  
-If you have any problems you can try [`cargo-cross`](https://github.com/rust-embedded/cross)
+After building, executables are found in the `target` directory.
+If you have any problems, you can try [`cargo-cross`](https://github.com/rust-embedded/cross)
+
+
+
+<!--
 
 ### Building for your host machine
 It's as simple as
 ```console
-$ cargo build --release -j 4 
+cargo build --release -j 4 
 ```
+
 
 ### Cross compiling for other targets
+-->
 
-#### Windows
+### Windows
+You'll need to install openssl. I recommend [`OpenSSL-Win64`](https://slproweb.com/products/Win32OpenSSL.html). Afterwards, add the bin folder to your environment `PATH`.  
+Or you can try [`vcpkg`](https://github.com/microsoft/vcpkg) with `vcpkg install openssl:x64-windows`  
+After that, you can build:  
 ```console
-$ cargo build --release --target x86_64-pc-windows-msvc
+cargo build --release --target x86_64-pc-windows-msvc
 ```
-or
+or with GNU:
 ```console
-$ cargo build --release --target x86_64-pc-windows-gnu
+cargo build --release --target x86_64-pc-windows-gnu
 ```
-#### Unix/Linux
+### Unix/Linux
 ```console
-$ cargo build --release --target x86_64-unknown-linux-gnu
+cargo build --release --target x86_64-unknown-linux-gnu
 ```
 
-#### musl
-Originally you could just do this
+### musl
+If you already have [`openssl`](https://github.com/openssl/openssl) installed for musl, you can just run
 ```console
-$ cargo build —-release --target x86_64-unknown-linux-musl
+cargo build —-release --target x86_64-unknown-linux-musl
 ```
-But recently I had to use [muslrust](https://github.com/clux/muslrust) which is docker image that has all the dependencies pre-installed such as `openssl` and `pq`.  
-Taken from the docs:  
+Otherwise, the easiest way to do this is to use a docker image such as [muslrust](https://github.com/clux/muslrust).  
+It has all the dependencies pre-installed like `openssl` and `pq`.  
+Create a function for your shell:
 
-Bash/ZSH:
+#### Bash/ZSH
 ```bash
 musl-build() {
   docker run \
@@ -48,7 +61,7 @@ musl-build() {
 }
 ```
 
-Powershell:
+#### Powershell
 ```powershell 
 function musl-build { `
   docker run -v "cargo-cache:/root/.cargo/registry" -v `
