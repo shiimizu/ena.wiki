@@ -11,3 +11,4 @@
 * [Considering Rust](https://www.youtube.com/watch?v=DnT-LUQgc7s)<sup> [[λ](https://news.ycombinator.com/item?id=22512214)][[α](https://archive.is/AqSko)]</sup>
 * [readrust.net/performance](https://readrust.net/performance)<sup> [[α](https://archive.is/p6CZ8)]</sup>
 * [Rethinking Systems Programming](https://thoughtram.io/rust-and-nickel/#/)
+* [The safeness of Rust](https://www.viva64.com/en/b/0733/)<sup> [[α](http://archive.is/OMoOM)]</sup>
