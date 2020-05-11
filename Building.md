@@ -1,9 +1,10 @@
 # Building Ena
 
-* [`openssl`](https://github.com/openssl/openssl) is a requisite as the [`mysql_async`](https://github.com/blackbeam/mysql_async) crate depends on it.
+* [`openssl`](https://github.com/openssl/openssl) is required since the [`mysql_async`](https://github.com/blackbeam/mysql_async) crate depends on it.
 
-Download and install [Rust](https://www.rust-lang.org/tools/install) if you haven't already.  
-Before building, clone the repo
+---
+
+Install [Rust](https://www.rust-lang.org/tools/install) if you haven't already. Then run  
 ```console
 git clone https://github.com/shiimizu/ena.git
 cd ena
@@ -27,7 +28,7 @@ cargo build --release -j 4
 -->
 
 ### Windows
-You'll need to install openssl. I recommend [`OpenSSL-Win64`](https://slproweb.com/products/Win32OpenSSL.html). Afterwards, add the bin folder to your environment `PATH`.  
+Have `openssl` installed. I suggest [`OpenSSL-Win64`](https://slproweb.com/products/Win32OpenSSL.html). Afterwards, add the `bin` folder to your `PATH` environment .  
 Or you can try [`vcpkg`](https://github.com/microsoft/vcpkg) with `vcpkg install openssl:x64-windows`  
 After that, you can build:  
 ```console
@@ -37,13 +38,22 @@ or with GNU:
 ```console
 cargo build --release --target x86_64-pc-windows-gnu
 ```
-### Unix/Linux
+### Linux/Unix
 ```console
 cargo build --release --target x86_64-unknown-linux-gnu
 ```
 
 ### musl
-If you already have [`openssl`](https://github.com/openssl/openssl) installed for musl, you can just run
+Get [`openssl`](https://github.com/openssl/openssl/releases) and build it against musl
+```console
+export PKG_CONFIG_ALLOW_CROSS=1
+export OPENSSL_DIR=/usr/local/ssl
+export CC=musl-gcc
+./configure --prefix=$OPENSSL_DIR linux-x86_64 no-shared no-async no-engine -DOPENSSL_NO_SECURE_MEMORY
+make -j4; sudo make install -j4
+```
+
+Now you can run
 ```console
 cargo build —-release --target x86_64-unknown-linux-musl
 ```
