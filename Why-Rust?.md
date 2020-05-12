@@ -12,4 +12,5 @@
 * [readrust.net/performance](https://readrust.net/performance)<sup> [[α](https://archive.is/p6CZ8)]</sup>
 * [Rethinking Systems Programming](https://thoughtram.io/rust-and-nickel/#/)
 * [The safeness of Rust](https://www.viva64.com/en/b/0733/)<sup> [[α](http://archive.is/OMoOM)]</sup>
+* [Bloat free](https://wiki.alopex.li/LetsBeRealAboutDependencies)<sup> [[α](http://archive.is/GAFX5)]</sup>
 * [JUST](https://old.reddit.com/r/rust/comments/ghuvoh/how_has_your_experience_been_with_average_backend/)<sup> [[α](http://archive.is/LlX6z)]</sup>
