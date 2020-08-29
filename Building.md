@@ -17,7 +17,7 @@ cargo build -jN --release
 
 ### Cross compiling for other targets
 
-Check the [tier targets](https://rust-lang.github.io/rustup-components-history/) and [platform support](https://rust-lang.github.io/rustup-components-history/) to find out which you want to build for.
+Check the [tier targets](https://rust-lang.github.io/rustup-components-history/) and [platform support](https://doc.rust-lang.org/nightly/rustc/platform-support.html) to find out which you want to build for.
 The most common `target`<small>s</small> are
 * `x86_64-pc-windows-msvc`
 * `x86_64-pc-windows-gnu`
